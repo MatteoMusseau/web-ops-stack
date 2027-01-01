@@ -1,6 +1,6 @@
 # web-ops-stack
 
-**This repo is part of my buid in public DevOps project**
+*This repo is part of my build in public DevOps project*
 
 A local lab for building and testing a small web hosting stack: deployment,
 backups and monitoring. It runs on KVM/libvirt virtual machines.
